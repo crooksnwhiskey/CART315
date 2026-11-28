@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!4 &3648129 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1969556407085848912, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+  m_PrefabInstance: {fileID: 1948810631}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &111652657
 GameObject:
   m_ObjectHideFlags: 0
@@ -2696,6 +2701,34 @@ MonoBehaviour:
   - {fileID: 1677873748}
   - {fileID: 658330759}
   speed: 0.3
+--- !u!114 &1710342413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1710342393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 203c6867b20f3437989bed928431461b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::mouseControls
+  _cameraHolderTransform: {fileID: 3648129}
+  _mouseSensitivity: 0.406
+  _maxCameraY: 80
+--- !u!114 &1710342414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1710342393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 779d3a335c426fb429b3f27047e6cd06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cart315.FirstPerson::Cart315.FirstPerson.FPInputManager
+  _actions: {fileID: -944628639613478452, guid: 99ed8763e50af044f9009e56dcfbc361, type: 3}
 --- !u!1 &1899833879
 GameObject:
   m_ObjectHideFlags: 0
@@ -2830,15 +2863,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1372339210156492926, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.74
+      value: -1.81
       objectReference: {fileID: 0}
     - target: {fileID: 1372339210156492926, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.52
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 1372339210156492926, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.56
+      value: 1.82
       objectReference: {fileID: 0}
     - target: {fileID: 1372339210156492926, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2904,13 +2937,26 @@ PrefabInstance:
       propertyPath: _mouseSensitivity
       value: 0.396
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5856394514190234186, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 3837351831601788211, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 4549146868092147746, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 522398293480352643, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 6500389095236949462, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 5309667239617855623, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+    - {fileID: 2269117464549292467, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1656500101664370645, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
-      insertIndex: 2
+      insertIndex: -1
+      addedObject: {fileID: 1710342413}
+    - targetCorrespondingSourceObject: {fileID: 1656500101664370645, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 1710342403}
+    - targetCorrespondingSourceObject: {fileID: 1656500101664370645, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1710342414}
   m_SourcePrefab: {fileID: 100100000, guid: 92efd63b18b726040a8e16e8643afde0, type: 3}
 --- !u!1 &2037017571
 GameObject:

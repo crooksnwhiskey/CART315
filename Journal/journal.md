@@ -146,4 +146,15 @@ I changed the skybox and updated the assets to give the game a more polished fee
 
 **GAME JAM**
 
+My original Idea was to make a first-person food kiosk game where the restaurant is a pentagon-shaped ring where the player is stuck constantly going around it and will do various jobs (take orders, prep, wrap, hand off) at stations as they pass.
+
+Nov 21
+
+my movement script interfered with the first-person controller. When I turned the controller off to fix that, I lost mouse look too which matters because the game needs both forced movement and the ability to look around for my vision.
+
+Nov 23
+
+I kept my own movement script and made a separate mouse look script
+
+next i want to create the 5 tasks the players have to complete. im deciding what the players input should be. im leaning towards mouse click input over keyboard input because if its going to be a timed game its easier for the players to click the mouse that they are already using, plus it will be less confusing as you never need to interact with the keyboard.
 https://discussions.unity.com/t/move-player-towards-gameobject/903813
