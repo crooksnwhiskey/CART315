@@ -7,6 +7,14 @@ public enum BagelType
     Sesame,
     Everything
 }
+public enum toppingType
+{
+    CreamCheese,
+    salmon,
+    pickles,
+    lemon,
+
+}
 
 public class OrderManager : MonoBehaviour
 {
@@ -18,6 +26,7 @@ public class OrderManager : MonoBehaviour
     public bool toastDone;
     public int toastLevel;
     public int toastClicks;
+    public toppingType wantedTopping;
 
 void Awake()
     {

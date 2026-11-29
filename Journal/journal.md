@@ -165,3 +165,9 @@ after creating the first bagel station, one thong has become very obvious; I bit
 
 my solution is to at a toast level, which the player has to click the right amount of times in the oven to toast the bagel properly. this adds some precision considering the player is always moving. as the game gets faster, this mechanic will get harder becasue the player will have to be precise in a shorter amount of time.
 
+thinking ahead:
+
+so far the game mechs have no punishment. an idea to fix this is to make the final station a delivery station, where the player can either deliver the bagel, done correctly, (maybe for some kind of point system?) or they can throw it out and start over. throwing out the bagel could be the punishment, leading to some sort of negative score. I wont think too far ahead right now, ill get to it when i get to it.
+
+as i was trying to make the toppings station, I couldn't figure out how to add the toppings in a certain order.
+
