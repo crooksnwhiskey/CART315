@@ -158,3 +158,10 @@ I kept my own movement script and made a separate mouse look script
 
 next i want to create the 5 tasks the players have to complete. im deciding what the players input should be. im leaning towards mouse click input over keyboard input because if its going to be a timed game its easier for the players to click the mouse that they are already using, plus it will be less confusing as you never need to interact with the keyboard.
 https://discussions.unity.com/t/move-player-towards-gameobject/903813
+
+Nov 28
+
+after creating the first bagel station, one thong has become very obvious; I bit off way more than I can chew. I spent many hours trying to make one station, and as of right now all the player can do is hold a bagel in their hands. I need to find a way to make the game easier to build while keeping the difficulty. Now that the player can hold an object, I want them to be able to put it in an oven. I dont know how that would require skill???? for now i just want to make the oven work, then I can figure out how to make it harder.
+
+my solution is to at a toast level, which the player has to click the right amount of times in the oven to toast the bagel properly. this adds some precision considering the player is always moving. as the game gets faster, this mechanic will get harder becasue the player will have to be precise in a shorter amount of time.
+

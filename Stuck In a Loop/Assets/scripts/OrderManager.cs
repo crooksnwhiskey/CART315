@@ -15,6 +15,9 @@ public class OrderManager : MonoBehaviour
     public TMP_Text ticketText;
     public BagelType wantedBagel;
     public bool bagelDone;
+    public bool toastDone;
+    public int toastLevel;
+    public int toastClicks;
 
 void Awake()
     {
@@ -32,13 +35,15 @@ void Awake()
         wantedBagel = (BagelType)Random.Range(0, 3);
         bagelDone = false;
         UpdateTicket();
+        toastLevel = Random.Range(0, 5);
+        toastClicks = 0;
+        toastDone = false;
     }
 
     public void UpdateTicket()
     {
        if (ticketText != null)
         {
-            ticketText.text = "ORDER:" + wantedBagel.ToString() + " bun.";
-        }
+            ticketText.text = "ORDER: " + wantedBagel + " bagel, toast x" + toastLevel + " (" + toastClicks + ")";        }
 }
 }
