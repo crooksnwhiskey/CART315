@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections.Generic;
 
 public enum BagelType
 {
@@ -26,7 +27,13 @@ public class OrderManager : MonoBehaviour
     public bool toastDone;
     public int toastLevel;
     public int toastClicks;
-    public toppingType wantedTopping;
+    public int toppingPresses;
+    public List<toppingType> wantedToppings = new List<toppingType>();
+    public List<toppingType> addedToppings = new List<toppingType>();
+    public int score;
+    public int wrapClicks;
+    public int wrapNeeded = 15;
+    public bool wrapDone;
 
 void Awake()
     {
@@ -43,16 +50,65 @@ void Awake()
     {
         wantedBagel = (BagelType)Random.Range(0, 3);
         bagelDone = false;
-        UpdateTicket();
-        toastLevel = Random.Range(0, 5);
+        toastLevel = Random.Range(1, 5);
         toastClicks = 0;
         toastDone = false;
-    }
-
-    public void UpdateTicket()
-    {
-       if (ticketText != null)
+        wantedToppings.Clear();
+        addedToppings.Clear();
+        List<toppingType> pool = new List<toppingType> { toppingType.CreamCheese, toppingType.salmon, toppingType.pickles, toppingType.lemon };
+        int numToppings = Random.Range(1, 5);
+        for (int i = 0; i < numToppings; i++)
         {
-            ticketText.text = "ORDER: " + wantedBagel + " bagel, toast x" + toastLevel + " (" + toastClicks + ")";        }
+            int pick = Random.Range(0, pool.Count);
+            wantedToppings.Add(pool[pick]);
+            pool.RemoveAt(pick);
+        }
+        wrapClicks = 0;
+        wrapDone = false;
+        UpdateTicket();
+        
+    }
+    
+    public void UpdateTicket()
+{
+    if (ticketText == null) return;
+
+    string wanted = "";
+    foreach (toppingType t in wantedToppings) wanted += t + " ";
+
+    string added = "";
+    foreach (toppingType t in addedToppings) added += t + " ";
+
+    ticketText.text = "ORDER: " + wantedBagel + " bun"
+        + "\nToast: " + toastLevel + " (" + toastClicks + ")"
+        + "\nToppings: " + wanted
+        + "\nAdded: " + added
+        + "\nWrap: " + wrapClicks + " / " + wrapNeeded;
+
+}
+
+public bool toppingMatch()
+{
+    if (wantedToppings.Count != addedToppings.Count) return false;
+    foreach (toppingType t in wantedToppings)
+    {
+        if (!addedToppings.Contains(t)) return false;
+    }
+    return true;
+}
+public void CheckOrder()
+{
+    if (!bagelDone || !toastDone || !wrapDone) return;
+
+    if (toppingMatch())
+    {
+        score++;
+        Debug.Log("Order Complete! Score: " + score);
+        NewOrder();
+    }
+    else
+    {
+        Debug.Log("Order Incorrect. Try Again.");
+    }
 }
 }

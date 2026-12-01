@@ -169,5 +169,9 @@ thinking ahead:
 
 so far the game mechs have no punishment. an idea to fix this is to make the final station a delivery station, where the player can either deliver the bagel, done correctly, (maybe for some kind of point system?) or they can throw it out and start over. throwing out the bagel could be the punishment, leading to some sort of negative score. I wont think too far ahead right now, ill get to it when i get to it.
 
-as i was trying to make the toppings station, I couldn't figure out how to add the toppings in a certain order.
+Nov 30
 
+as i was trying to make the toppings station, I couldn't figure out how to make the player add the toppings in a certain order.
+https://www.reddit.com/r/Unity2D/comments/zlmb2m/how_do_i_check_the_sequenceorder_of_buttons/
+I failed a bunch of times and decided to make it simpler. now the player just has to put the correct toppings on, no matter the order. I think this makes this station quite a bit less fun because It removes a level of precision that would make the players have to be more focused as the game speeds up.
+the next step is making the wrapping station. although its not too innovative, itll be essentially the same as  the oven station. the difference will be the number of times you have to press it. I intend for the wrapping station to be a much Higher number so that the player has to spam their input, rather than entering a precise number, making the same mech feel different.
