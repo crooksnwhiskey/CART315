@@ -175,3 +175,5 @@ as i was trying to make the toppings station, I couldn't figure out how to make 
 https://www.reddit.com/r/Unity2D/comments/zlmb2m/how_do_i_check_the_sequenceorder_of_buttons/
 I failed a bunch of times and decided to make it simpler. now the player just has to put the correct toppings on, no matter the order. I think this makes this station quite a bit less fun because It removes a level of precision that would make the players have to be more focused as the game speeds up.
 the next step is making the wrapping station. although its not too innovative, itll be essentially the same as  the oven station. the difference will be the number of times you have to press it. I intend for the wrapping station to be a much Higher number so that the player has to spam their input, rather than entering a precise number, making the same mech feel different.
+
+the base mechanics of the game are done. im tired. the next couple of days will be focused on tweaking the game to make it more enjoyable, as well as adding some ui/player instructions.
