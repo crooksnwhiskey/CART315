@@ -100,7 +100,6 @@ public class OrderManager : MonoBehaviour
     {
         return bagelDone && toastDone && wrapDone && toppingMatch();
     }
-    if (!bagelDone || !toastDone || !wrapDone) return;
 
     public void Deliver()
     {
@@ -120,5 +119,4 @@ public class OrderManager : MonoBehaviour
         score -= pointsTrash;
         NewOrder();
     }
-}
 }
