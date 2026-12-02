@@ -179,3 +179,6 @@ the next step is making the wrapping station. although its not too innovative, i
 the base mechanics of the game are done. im tired. the next couple of days will be focused on tweaking the game to make it more enjoyable, as well as adding some ui/player instructions.
 https://youtu.be/zc8ac_qUXQY
 
+Dec 1 
+
+A lot of work was done today. I Ironed out a lot of things but most importantly I made a start and end screen for the game. this is important because the start screen has information on how to play the game. the end screen also displays the score, giving the players a target to work towards. Right now the games biggest problem is that its absolutely hideous and theres no sounds at all, which makes it feel less rewarding.
