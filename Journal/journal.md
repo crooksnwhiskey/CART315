@@ -177,3 +177,5 @@ I failed a bunch of times and decided to make it simpler. now the player just ha
 the next step is making the wrapping station. although its not too innovative, itll be essentially the same as  the oven station. the difference will be the number of times you have to press it. I intend for the wrapping station to be a much Higher number so that the player has to spam their input, rather than entering a precise number, making the same mech feel different.
 
 the base mechanics of the game are done. im tired. the next couple of days will be focused on tweaking the game to make it more enjoyable, as well as adding some ui/player instructions.
+https://youtu.be/zc8ac_qUXQY
+

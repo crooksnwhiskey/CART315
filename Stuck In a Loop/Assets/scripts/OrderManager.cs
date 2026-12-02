@@ -2,6 +2,8 @@ using UnityEngine;
 using TMPro;
 using System.Collections.Generic;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 public enum BagelType
 {
@@ -21,6 +23,7 @@ public class OrderManager : MonoBehaviour
 {
     public static OrderManager Instance;
     public TMP_Text ticketText;
+    public TMP_Text timerText;
     public BagelType wantedBagel;
     public bool bagelDone;
     public bool toastDone;
@@ -42,6 +45,8 @@ public class OrderManager : MonoBehaviour
     public GameObject[] bagelsOnCounter;
     public GameObject bagelsHeld;
     public Slider scoreBar;
+public static int totalSecondsEmployed;
+    float elapsedTime = 0f;
     void Awake()
     {
         Instance = this;
@@ -87,7 +92,8 @@ public class OrderManager : MonoBehaviour
         string added = "";
         foreach (toppingType t in addedToppings) added += t + " ";
 
-        ticketText.text = "TICKET: " 
+        ticketText.text = " "
+         +  "\nTICKET: " 
             + "\nBagel: " + wantedBagel + " bun"
             + "\nToast: " + toastLevel + " (" + toastClicks + ")"
             + "\nToppings: " + wanted
@@ -133,5 +139,16 @@ public class OrderManager : MonoBehaviour
         score -= drainRate * Time.deltaTime;
         score = Mathf.Clamp(score, minScore, maxScore);
         if (scoreBar != null) scoreBar.value = score;
+        if (score <= minScore)
+        {
+            totalSecondsEmployed = Mathf.FloorToInt(elapsedTime);
+            Time.timeScale = 1f; // Pause the game
+            SceneManager.LoadScene("GameOver");
+        }
+        elapsedTime += Time.deltaTime;
+        if (timerText != null)
+        {
+            timerText.text = "Seconds Employed: " + Mathf.FloorToInt(elapsedTime);
+        }
     }
 }
