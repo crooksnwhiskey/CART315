@@ -35,6 +35,8 @@ public class OrderManager : MonoBehaviour
     public int pointsCorrect = 10;
     public int pointsWrong = 5;    // lost for a wrong delivery
     public int pointsTrash = 2;    // lost for throwing the order out
+    public GameObject[] bagelsOnCounter;
+    public GameObject bagelsHeld;
 
     void Awake()
     {
@@ -48,6 +50,8 @@ public class OrderManager : MonoBehaviour
 
     public void NewOrder()
     {
+        if (bagelsHeld != null) Destroy(bagelsHeld);
+        foreach (GameObject b in bagelsOnCounter) b.SetActive(true);
         wantedBagel = (BagelType)Random.Range(0, 3);
         bagelDone = false;
         toastLevel = Random.Range(1, 5);
