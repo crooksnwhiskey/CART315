@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using System.Collections.Generic;
+using UnityEngine.UI;
 
 public enum BagelType
 {
@@ -31,13 +32,16 @@ public class OrderManager : MonoBehaviour
     public int wrapNeeded = 15;
     public bool wrapDone;
 
-    public int score;
-    public int pointsCorrect = 10;
+    public float score = 100f;
+    public float maxScore = 100f;
+    public float minScore = 0f;
+    public float drainRate = 1f; 
+    public int pointsCorrect = 30;
     public int pointsWrong = 5;    // lost for a wrong delivery
     public int pointsTrash = 2;    // lost for throwing the order out
     public GameObject[] bagelsOnCounter;
     public GameObject bagelsHeld;
-
+    public Slider scoreBar;
     void Awake()
     {
         Instance = this;
@@ -46,6 +50,7 @@ public class OrderManager : MonoBehaviour
     void Start()
     {
         NewOrder();
+        score = maxScore;
     }
 
     public void NewOrder()
@@ -82,8 +87,8 @@ public class OrderManager : MonoBehaviour
         string added = "";
         foreach (toppingType t in addedToppings) added += t + " ";
 
-        ticketText.text = "SCORE: " + score
-            + "\nORDER: " + wantedBagel + " bun"
+        ticketText.text = "TICKET: " 
+            + "\nBagel: " + wantedBagel + " bun"
             + "\nToast: " + toastLevel + " (" + toastClicks + ")"
             + "\nToppings: " + wanted
             + "\nAdded: " + added
@@ -109,7 +114,7 @@ public class OrderManager : MonoBehaviour
     {
         if (OrderIsCorrect())
         {
-            score += pointsCorrect;
+             score += pointsCorrect;
         }
         else
         {
@@ -122,5 +127,11 @@ public class OrderManager : MonoBehaviour
     {
         score -= pointsTrash;
         NewOrder();
+    }
+    public void Update()
+    {
+        score -= drainRate * Time.deltaTime;
+        score = Mathf.Clamp(score, minScore, maxScore);
+        if (scoreBar != null) scoreBar.value = score;
     }
 }
