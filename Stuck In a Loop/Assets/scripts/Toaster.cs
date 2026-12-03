@@ -10,7 +10,7 @@ public class Toaster : MonoBehaviour
         if (!Mouse.current.leftButton.wasPressedThisFrame) return;
 
         OrderManager order = OrderManager.Instance;
-        if (!order.bagelDone || order.toastDone) return;
+        if (!order.bagelDone) return;
 
         Transform cam = Camera.main.transform;
         if (Physics.Raycast(cam.position, cam.forward, out RaycastHit hit, reach, ~0, QueryTriggerInteraction.Ignore))

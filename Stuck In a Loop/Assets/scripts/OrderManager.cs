@@ -95,7 +95,7 @@ public static int totalSecondsEmployed;
         ticketText.text = " "
          +  "\nTICKET: " 
             + "\nBagel: " + wantedBagel + " bun"
-            + "\nToast: " + toastLevel + " (" + toastClicks + ")"
+            + "\nOven: " + toastLevel + " (" + toastClicks + ")"
             + "\nToppings: " + wanted
             + "\nAdded: " + added
             + "\nWrap: " + wrapClicks + " / " + wrapNeeded;
@@ -113,7 +113,7 @@ public static int totalSecondsEmployed;
 
     public bool OrderIsCorrect()
     {
-        return bagelDone && toastDone && wrapDone && toppingMatch();
+        return bagelDone && toastClicks == toastLevel && wrapDone && toppingMatch();
     }
 
     public void Deliver()
