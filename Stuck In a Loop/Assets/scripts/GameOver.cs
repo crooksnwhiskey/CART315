@@ -11,7 +11,7 @@ public class GameOverScreen : MonoBehaviour
         Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        gameOverText.text = "Game Over\nYou were employed for " + OrderManager.totalSecondsEmployed + " seconds.";
+        gameOverText.text = "FIRED\nYou were employed for " + OrderManager.totalSecondsEmployed + " seconds.";
     }
 
     public void PlayAgain()
